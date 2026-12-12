@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+faiss-cpu
+numpy
+pandas
+plotly
+google-generativeai
